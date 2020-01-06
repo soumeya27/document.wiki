@@ -1,7 +1,12 @@
-Welcome to the document wiki!
+Welcome to the document wiki
 
-# This is my documentation
-## This is a second title
+# Overview
+## instructions
+
+1.choose the project document 
+2. Define your target audience 
+3. Define the deliverable 
+
 
 
  
